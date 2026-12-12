@@ -14,7 +14,7 @@ python3 main.py
 
 ## About this entry
 
-Every adult home has the chair: not clean enough for the wardrobe, not dirty enough for the wash, so the clothes live there in a permanent halfway state. The tip treats that chair the way a loading screen treats a stalled task — with fake helpfulness and no intention of fixing it.
+Every adult home has the chair: not clean enough for the wardrobe, not dirty enough for the wash, so the clothes sit there in a permanent halfway state. The tip names it for what it is — a progress bar stuck at 90% — in the fake-helpful voice of the loading screen it imitates.
 
 ---
 
