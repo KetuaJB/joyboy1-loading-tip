@@ -7,8 +7,8 @@ Writes one loading screen tip for surviving everyday adult life to
 import os
 
 LINE = (
-    "Tip: The laundry chair is not a wardrobe, but it is now the most "
-    "honest piece of furniture you own."
+    "Tip: The laundry chair isn't a wardrobe; it's a progress bar "
+    "that's been stuck at 90% since Tuesday."
 )
 
 
